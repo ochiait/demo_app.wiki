@@ -2,7 +2,7 @@
 
 ## 準備
 
-* ssh 接続機能を「有効」にする [参照](http://www.xserver.ne.jp/manual/man_server_ssh.php)
+* ssh 接続機能を「有効」にする [(http://www.xserver.ne.jp/manual/man_server_ssh.php)](http://www.xserver.ne.jp/manual/man_server_ssh.php)
 
 * SSHソフト(Tera Term)のでログイン [参照](http://www.xserver.ne.jp/manual/man_server_ssh_connect_tera.php)
 
