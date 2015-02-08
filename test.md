@@ -4,7 +4,7 @@
 
 * ssh 接続機能を「有効」にする [参照](http://www.xserver.ne.jp/manual/man_server_ssh.php)
 
-* SSHソフト(Tera Term)のでログイン [参照]（http://www.xserver.ne.jp/manual/man_server_ssh_connect_tera.php）
+* SSHソフト(Tera Term)のでログイン [参照](http://www.xserver.ne.jp/manual/man_server_ssh_connect_tera.php)
 
 
 ## GNU gettextをインストール
@@ -47,5 +47,6 @@ $ make install
 ```
 $ ~/opt/bin/git --version
 ```
-[参考サイト]（http://blog.xj4d.com/?p=220）
+
+[参考サイト](http://blog.xj4d.com/?p=220)
 ありがとうございました。
