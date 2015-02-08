@@ -6,12 +6,13 @@
  [http://www.xserver.ne.jp/manual/man_server_ssh.php](http://www.xserver.ne.jp/manual/man_server_ssh.php)
 
 * SSHソフト(Tera Term)のでログイン<br>
- [http://www.xserver.ne.jp/manual/man_server_ssh_connect_tera.php](http://www.xserver.ne.jp/manual/man_server_ssh_connect_tera.php)
+(http://www.xserver.ne.jp/manual/man_server_ssh_connect_tera.php)
 
 
 ## GNU gettextをインストール
 
-* ダウンロード元(http://ftp.gnu.org/gnu/gettext/)
+* ダウンロード元<br>
+(http://ftp.gnu.org/gnu/gettext/)
 
 ※2015年2月9日時点ではgettext-0.19.4が最新
 
